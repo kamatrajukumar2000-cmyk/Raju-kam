@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kamatrajukumar2000-cmyk.github.io/Raju-kam/sitemap.xml
+Sitemap: https://swekshacvd.com/sitemap.xml
